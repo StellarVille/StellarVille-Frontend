@@ -22,5 +22,8 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      - name: Unit & component tests (Vitest + React Testing Library)
+        run: npm test
+
       - name: Next.js production build & typecheck
         run: npm run build
